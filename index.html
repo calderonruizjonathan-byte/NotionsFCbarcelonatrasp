@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noticias de Traspasos del Barcelona</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #004d99 0%, #0066cc 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #001a4d 0%, #003d7a 100%);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .news-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+        }
+        
+        .news-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+        }
+        
+        .card-header {
+            background: linear-gradient(135deg, #0066cc 0%, #004d99 100%);
+            color: white;
+            padding: 1.5rem;
+            text-align: center;
+        }
+        
+        .card-header h2 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .card-body {
+            padding: 1.5rem;
+        }
+        
+        .card-body p {
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+        
+        .badge {
+            display: inline-block;
+            background: #0066cc;
+            color: white;
+            padding: 0.4rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-bottom: 1rem;
+        }
+        
+        footer {
+            background: #001a4d;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+        
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>⚽ Noticias del Barcelona</h1>
+        <p>Las mejores noticias de los traspasos del Barcelona en el mundo</p>
+    </header>
+    
+    <div class="container">
+        <div class="news-grid">
+            <div class="news-card">
+                <div class="card-header">
+                    <h2>📰 Últimas Noticias</h2>
+                </div>
+                <div class="card-body">
+                    <span class="badge">Actualizado Hoy</span>
+                    <p>Mantente informado sobre los últimos movimientos del FC Barcelona. Aquí encontrarás todas las noticias sobre traspasos, fichajes y movimientos de jugadores.</p>
+                    <p>¡Sigue de cerca todas las actualizaciones del club azulgrana!</p>
+                </div>
+            </div>
+            
+            <div class="news-card">
+                <div class="card-header">
+                    <h2>🎯 Fichajes</h2>
+                </div>
+                <div class="card-body">
+                    <span class="badge">Traspasos</span>
+                    <p>Descubre los fichajes más recientes del Barcelona. Conoce las últimas incorporaciones y despedidas de jugadores del club.</p>
+                    <p>Información detallada sobre cada movimiento del mercado.</p>
+                </div>
+            </div>
+            
+            <div class="news-card">
+                <div class="card-header">
+                    <h2>🌍 Mercado Global</h2>
+                </div>
+                <div class="card-body">
+                    <span class="badge">Internacional</span>
+                    <p>Noticias de traspasos del Barcelona alrededor del mundo. Sigue la cobertura internacional de los movimientos azulgranas.</p>
+                    <p>Lo más relevante del mercado futbolístico internacional.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>&copy; 2026 Noticias del FC Barcelona | Traspasos y Fichajes</p>
+        <p>Toda la información sobre tu equipo favorito</p>
+    </footer>
+</body>
+</html>
